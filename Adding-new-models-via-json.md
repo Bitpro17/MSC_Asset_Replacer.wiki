@@ -17,8 +17,6 @@ In this file you can copy the following as an example:
       {
          "objFile":"another_example.obj",
          "textureFile":"grille_material.png",
-         "metallic":1.0,
-         "glossiness":0.2,
          "mode":1,
          "targetName":"grille gt(Clone)"
       },
