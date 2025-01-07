@@ -1,6 +1,6 @@
 ## Asset Replacer
 
-**If you already have unity working nicely, then you can try using the via unity method for more control! Otherwise i recommend you use json method**
+**If you already have unity working nicely and want extra control or something, then you can try using the via unity method! Otherwise i recommend you use json method**
 
 [Adding new models via json](https://github.com/Bitpro17/MSC_Asset_Replacer/wiki/Adding-new-models-via-json)
 
