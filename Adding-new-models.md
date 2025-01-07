@@ -13,3 +13,5 @@ Once you have managed to set it up and create a msc assetbundle project, follow 
 - Build the bundle as instructed by [the guide previously mentioned](https://github.com/piotrulos/MSCModLoader/wiki/How-to-create-and-use-Asset-Bundles) and copy it into the assets folder of the asset replacer mod. Now it should load into the game.
 
 ![image](https://github.com/user-attachments/assets/e4ac34bd-5f9f-4166-ae4a-433c9f6ed470)
+
+Note that one assetbundle can have as many prefabs as you want and they will all be loaded
