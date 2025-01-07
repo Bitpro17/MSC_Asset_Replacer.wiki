@@ -17,4 +17,6 @@ As another example, here you can see that for the gt grille, the name of the mes
 
 in this case we can just set mode to target object name instead.
 
-Note that currently this mod only replaces meshes on MeshFilter components, so no teimo huge boobies meshlaps (since that doesn't use meshfilter afaik)
+Note that:
+- Currently this mod only replaces meshes on MeshFilter components, so no teimo huge boobies meshlaps (since that doesn't use meshfilter afaik)
+- This mod is only intended for making changes to "small" things, i dont even want to imagine what would happen if you tried to change satsuma body for example with this:D (ig atleast the colliders would be all wrong and all)
