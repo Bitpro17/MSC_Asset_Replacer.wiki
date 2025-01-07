@@ -8,10 +8,9 @@ In this file you can copy the following as an example:
    "meshes":[
       {
          "objFile":"example.obj",
-         "textureFile":"",
          "hexColor":"#FF0000",
          "metallic":0.1,
-         "glossiness":0.75,
+         "glossiness":0.69,
          "targetName":"furdice"
       },
       {
