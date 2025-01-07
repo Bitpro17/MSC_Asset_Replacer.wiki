@@ -6,6 +6,6 @@
 
 [Adding new models via unity](https://github.com/Bitpro17/MSC_Asset_Replacer/wiki/Adding-new-models-via-unity)
 
-
-
 [Adding new sounds](https://github.com/Bitpro17/MSC_Asset_Replacer/wiki/Adding-new-sounds)
+
+[Finding mesh object name with developer toolset 2](https://github.com/Bitpro17/MSC_Asset_Replacer/wiki/Finding-mesh-object-name-with-developer-toolset-2)
