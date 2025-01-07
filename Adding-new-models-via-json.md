@@ -22,7 +22,7 @@ In this file you can copy the following as an example:
    ]
 }
 ```
-So basically you can write put as many of these json objects into the array as you want and you can add more fields to modify it as you wish:)
+So basically you can put as many of these json objects into the array as you want and you can add more fields to modify the meshes as you wish:)
 
 | **Name**       | **Type**   | **Description**                                                                                                                                      | **Default Value** |
 |----------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
