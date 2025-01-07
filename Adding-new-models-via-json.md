@@ -2,7 +2,7 @@
 
 Create a new file into the assets folder  of this mod or any subfolder inside it, and call it _whatever_.json
 
-In this file you can copy the following as an example:
+Into this file you can copy the following as an example:
 ```
 {
    "meshes":[
