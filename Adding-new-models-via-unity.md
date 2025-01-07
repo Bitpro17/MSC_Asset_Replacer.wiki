@@ -15,3 +15,5 @@ Once you have managed to set it up and create a msc assetbundle project, follow 
 ![image](https://github.com/user-attachments/assets/e4ac34bd-5f9f-4166-ae4a-433c9f6ed470)
 
 Note that one assetbundle can have as many prefabs as you want and they will all be loaded
+
+If you have trouble finding correct target name, you can look at [this page](https://github.com/Bitpro17/MSC_Asset_Replacer/wiki/Finding-mesh-object-name-with-developer-toolset-2)
