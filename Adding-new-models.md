@@ -1,0 +1,14 @@
+Firstly, you will need to have unity 5.0.0f4 installed and functional, follow [this guide](https://github.com/piotrulos/MSCModLoader/wiki/How-to-create-and-use-Asset-Bundles) if you don't have it setup.
+
+Once you have managed to set it up and create a msc assetbundle project, follow these steps:
+
+- Download the minibuild version from the releases tab
+- Drag it into your unity project assets
+- Drag in your model (as .fbx for example) and textures etc.
+- Drag the model into the game hierarchy and from there back into the assets folder, it should become a prefab (and look blue)
+- Click on the prefab in the assets, from the inspector add a MeshReplacement component and set it up as you wish
+- Create and add any materials etc. to your prefab and set it up as you wish
+- Put the prefab into an assetbundle named _whatever_.unity3d
+- Build the bundle as instructed by [the guide previously mentioned](https://github.com/piotrulos/MSCModLoader/wiki/How-to-create-and-use-Asset-Bundles) and copy it into the assets folder of the asset replacer mod. Now it should load into the game.
+
+![image](https://github.com/user-attachments/assets/e4ac34bd-5f9f-4166-ae4a-433c9f6ed470)
