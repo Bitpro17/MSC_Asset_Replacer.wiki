@@ -2,22 +2,13 @@
 
 Create a new file into the assets folder  of this mod or any subfolder inside it, and call it _whatever_.json
 
-Into this file you can copy the following as an example:
+Into this file you can copy the following as a bare minimum:
 ```
 {
    "meshes":[
       {
          "objFile":"example.obj",
-         "hexColor":"#FF0000",
-         "metallic":0.1,
-         "glossiness":0.69,
-         "targetName":"furdice"
-      },
-      {
-         "objFile":"another_example.obj",
-         "textureFile":"grille_material.png",
-         "mode":1,
-         "targetName":"grille gt(Clone)"
+         "targetName":"furdice",
       },
    ]
 }
@@ -35,3 +26,28 @@ If you have trouble finding correct target name, you can look at [this page](htt
 | metallic       | float      | defines the look of the material, range from 0.0 to 1.0.                                                                                              | 0.0               |
 | glossiness     | float      | defines the look of the material, range from 0.0 to 1.0.                                                                                              | 0.5               |
 | mode           | integer    | if set to 0, targetName defines the name of the mesh to replace. If set to 1, defines the name of the GameObject which should have its mesh replaced. | 0                 |
+
+**Example of using more fields:**
+
+note that this of course doesn't work copy pasted because of the comments
+
+```
+{
+   "meshes":[
+      {
+         "objFile":"bumper.obj",
+         "mode":1,                           The mesh name of grille gt is empty, so we need to target the name of the object itself like this.
+         "targetName":"grille gt(Clone)",    Now this is the name of the object itself
+         "hexColor":"#FF00FF7A",             Make it color purple and half transparent
+         "metallic":0.85,                    This determines how much it reflects light of the environment, set it to 85%
+         "glossiness":0.7,                   This determines how smooth the surface looks like
+      },
+      {                                      You can just put as many of these into single files as you want.
+         "objFile":"bumper.obj",
+         "targetName":"grille gt(Clone)",
+         ...
+      },
+      ...
+   ]
+}
+```
