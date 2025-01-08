@@ -2,7 +2,7 @@ Firstly, you will need to have unity 5.0.0f4 installed and functional, follow [t
 
 Once you have managed to set it up and create a msc assetbundle project, follow these steps:
 
-- [Download the minibuild version from the releases tab](https://github.com/Bitpro17/MSC_Asset_Replacer/releases/download/MiniBuild/AssetReplacer-MiniBuild.dll)
+- [Download the minibuild version from the releases tab](https://github.com/Bitpro17/https://github.com/Bitpro17/MSC_Asset_Replacer/releases/download/MiniBuild/AssetReplacer.dll)
 - Drag it into your unity project assets
 - Drag in your model (as .fbx for example) and textures etc.
 - Drag the model into the game hierarchy and from there back into the assets folder, it should become a prefab (and look blue)
