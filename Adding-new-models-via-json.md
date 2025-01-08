@@ -44,7 +44,7 @@ note that this of course doesn't work copy pasted because of the comments
       },
       {                                      You can just put as many of these into single files as you want.
          "objFile":"bumper.obj",
-         "targetName":"grille gt(Clone)",
+         "targetName":"whatever",
          ...
       },
       ...
